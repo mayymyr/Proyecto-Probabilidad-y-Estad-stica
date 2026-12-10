@@ -1,0 +1,35 @@
+#   - Cada línea tiene el formato   NOMBRE: valores
+#   - Los valores van separados por espacios o comas (el decimal es punto).
+#   - Las líneas vacías y las que empiezan con # se ignoran (son comentarios).
+#   - PUNTOS_* y CENTROIDES_* se escriben como pares "x y" separados por ;
+#   - No cambies los NOMBRES (el programa los busca); SÍ puedes cambiar los valores.
+#   - Si un dato falta o es inválido, el programa avisa y te pide que lo escribas.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+# Calificaciones de 20 alumnos (media, mediana, moda, varianza, desviación, percentiles)
+CALIFICACIONES: 78 85 92 67 85 74 90 85 62 88 95 70 85 79 83 91 67 76 88 100
+
+# Estaturas de 30 estudiantes (histograma)
+ESTATURAS: 158 162 165 170 172 168 175 180 167 171 163 169 174 178 166 173 169 160 177 170 164 172 168 181 165 171 176 162 169 173
+
+# Tiempos de entrega (min) de dos grupos (caja y bigote)
+TIEMPOS_A: 12 15 14 10 18 16 13 15 17 14 40 11 16 15 13
+TIEMPOS_B: 20 22 25 19 24 27 23 21 26 28 22 24 25 23 21
+
+# Datos de 12 alumnos con 4 variables (covarianza, correlación, matriz de correlación)
+HORAS_ESTUDIO: 2 4 5 1 6 8 3 7 9 2 5 6
+NOTA_FINAL: 55 65 70 50 78 90 60 85 95 58 72 80
+HORAS_SUENO: 8 7 6 5 7 6 8 6 5 7 8 7
+FALTAS: 5 3 2 6 2 0 4 1 0 5 2 1
+
+# Temperatura de cada mes del año (gráficos XY)
+MESES: 1 2 3 4 5 6 7 8 9 10 11 12
+TEMPERATURA: 14 16 19 22 25 27 26 26 24 21 17 14
+
+# Datos con crecimiento aproximadamente cuadrático (ajuste de curvas)
+X_AJUSTE: 1 2 3 4 5 6 7 8 9 10
+Y_AJUSTE: 2.3 4.1 7.0 11.8 18.5 26.2 35.6 45.3 59.1 72.4
+
+# Puntos (x y) que forman 3 grupos mezclados, y centroides iniciales (clusters)
+PUNTOS_CLUSTER: 1.5 2.0; 7.5 8.2; 7.9 2.1; 2.2 1.8; 8.3 7.6; 8.5 1.7; 2.5 2.6; 8.8 8.9; 9.1 2.6; 1.8 2.9; 7.2 7.4; 7.4 3.0; 2.9 2.2; 9.0 7.8; 8.8 3.2; 1.2 1.5; 8.1 9.2; 8.0 1.2; 2.4 3.1; 7.8 8.6; 9.3 1.9; 3.0 2.8; 8.6 8.1; 7.6 2.4
+CENTROIDES_INICIALES: 0.0 0.0; 10.0 10.0; 10.0 0.0
